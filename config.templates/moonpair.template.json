@@ -1,0 +1,29 @@
+{
+  "display": {
+    "internalPanelPrefix": "\\\\?\\DISPLAY#<YOUR_INTERNAL_PANEL_ID>#",
+    "internalWidth": 2560,
+    "internalHeight": 1440,
+    "internalHz": 60.0,
+    "internalScalePct": 150,
+    "internalRefreshNum": 60,
+    "internalRefreshDen": 1,
+    "virtualDisplayPrefix": "\\\\?\\DISPLAY#<YOUR_VIRTUAL_DISPLAY_ID>#",
+    "virtualDisplayName": "VDD by MTT",
+    "virtualWidth": 1920,
+    "virtualHeight": 1080,
+    "virtualHz": 60.0,
+    "virtualScalePct": 100
+  },
+  "sunshine": {
+    "logPath": "C:\\Program Files\\Sunshine\\config\\sunshine.log",
+    "processName": "sunshine",
+    "streamUdpPort": 47998
+  },
+  "audio": {
+    "enabled": true,
+    "physicalMicPattern": "<YOUR_PHYSICAL_MIC_NAME>",
+    "virtualMicPattern": "Sunshine Virtual Microphone",
+    "bridgeDevicePattern": "VB-Audio Virtual Cable",
+    "micBridgeExePath": "..\\MicBridge\\MicBridge.exe"
+  }
+}

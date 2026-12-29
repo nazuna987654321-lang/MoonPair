@@ -1,0 +1,17 @@
+{
+  "easyTierExe": "easytier-core.exe",
+  "relayHost": "198.51.100.10",
+  "relayPort": 11010,
+  "rpcPort": 15888,
+  "streamUdpPort": 47998,
+  "probeTargets": [
+    "223.5.5.5:443",
+    "119.29.29.29:443"
+  ],
+  "defaultStrategy": "B",
+  "strategyFiles": {
+    "A": "config\\strategy-a-hybrid.toml",
+    "B": "config\\strategy-b-relay.toml",
+    "C": "config\\strategy-c-p2p.toml"
+  }
+}

@@ -1,0 +1,27 @@
+instance_name = "moonpair-host-relay"
+hostname = "host-easytier"
+ipv4 = "10.126.126.1/24"
+dhcp = false
+listeners = ["udp://0.0.0.0:11010", "tcp://0.0.0.0:11010"]
+rpc_portal = "127.0.0.1:15888"
+stun_servers = ["198.51.100.20:3478", "198.51.100.21:3478"]
+
+[network_identity]
+network_name = "<YOUR_PRIVATE_NETWORK_NAME>"
+network_secret = "<REPLACE_WITH_STRONG_RANDOM_SECRET>"
+
+[[peer]]
+uri = "tcp://198.51.100.10:11010"
+
+[flags]
+disable_p2p = true
+disable_sym_hole_punching = true
+latency_first = false
+enable_encryption = true
+enable_exit_node = false
+private_mode = false
+relay_network_whitelist = ""
+relay_all_peer_rpc = false
+disable_relay_data = true
+disable_relay_kcp = true
+disable_relay_quic = true

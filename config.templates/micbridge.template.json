@@ -1,0 +1,8 @@
+{
+  "physicalMicPattern": "<YOUR_PHYSICAL_MIC_NAME>",
+  "virtualMicPattern": "Sunshine Virtual Microphone",
+  "cableRenderPattern": "VB-Audio Virtual Cable",
+  "moonPairRequestFile": "..\\MoonPair\\state\\request",
+  "logFile": "logs\\micbridge.log",
+  "stopFlagFile": "state\\stop.flag"
+}

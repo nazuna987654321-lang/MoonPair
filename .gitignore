@@ -1,0 +1,28 @@
+# Build outputs & binaries (never commit compiled or third-party binaries)
+build/
+bin/
+obj/
+*.exe
+*.dll
+*.sys
+*.pdb
+
+# Local runtime state, logs & user configs (never commit real secrets or host IDs)
+state/
+logs/
+*.log
+*.flag
+*.config.json
+!config.templates/*.json
+*.toml
+!config.templates/*.toml
+
+# Secrets, QR codes, keys & screenshots
+*.png
+*.jpg
+*.jpeg
+*.key
+*.pem
+id_ed25519*
+*.reg
+*.bak
